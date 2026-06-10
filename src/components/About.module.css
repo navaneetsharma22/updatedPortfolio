@@ -1,0 +1,213 @@
+.about {
+  padding: var(--section-padding);
+  position: relative;
+  overflow: hidden;
+}
+
+.aboutInner {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.aboutImageCol {
+  flex: 0 0 420px;
+  position: relative;
+}
+
+.aboutImageWrap {
+  width: 100%;
+  height: 520px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  border: 1px solid var(--border-subtle);
+}
+
+.aboutImageWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aboutImageDecor {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  width: 100px;
+  height: 100px;
+  border: 2px solid var(--accent-purple);
+  border-radius: var(--radius-md);
+  opacity: 0.3;
+  z-index: -1;
+}
+
+.aboutImageDecor2 {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 80px;
+  height: 80px;
+  background: var(--accent-purple-glow);
+  border-radius: 50%;
+  filter: blur(40px);
+  z-index: -1;
+}
+
+.expBadge {
+  position: absolute;
+  bottom: 30px;
+  right: -30px;
+  background: var(--accent-purple);
+  color: var(--text-white);
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  text-align: center;
+  box-shadow: 0 10px 40px var(--accent-purple-glow);
+}
+
+.expBadgeNumber {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 700;
+  display: block;
+  line-height: 1;
+}
+
+.expBadgeLabel {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+  display: block;
+  opacity: 0.9;
+}
+
+.aboutContent {
+  flex: 1;
+}
+
+.aboutText {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.aboutHighlight {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--text-gray);
+  line-height: 1.8;
+  margin-bottom: 32px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent-purple);
+}
+
+.aboutStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.aboutStatItem {
+  background: var(--bg-card);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  text-align: center;
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-base);
+}
+
+.aboutStatItem:hover {
+  border-color: var(--accent-purple);
+  transform: translateY(-3px);
+}
+
+.aboutStatNum {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--accent-purple);
+  display: block;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.aboutStatLabel {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.aboutCta {
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 1079px) {
+  .aboutInner {
+    gap: 50px;
+  }
+
+  .aboutImageCol {
+    flex: 0 0 340px;
+  }
+
+  .aboutImageWrap {
+    height: 440px;
+  }
+
+  .expBadge {
+    right: -10px;
+  }
+}
+
+@media (max-width: 809px) {
+  .aboutInner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .aboutImageCol {
+    flex: none;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .aboutImageWrap {
+    height: 380px;
+  }
+
+  .expBadge {
+    right: 10px;
+    bottom: 20px;
+    padding: 16px 20px;
+  }
+
+  .expBadgeNumber {
+    font-size: 28px;
+  }
+
+  .aboutStats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .aboutStatItem {
+    padding: 16px;
+  }
+
+  .aboutStatNum {
+    font-size: 24px;
+  }
+
+  .aboutCta {
+    flex-direction: column;
+  }
+}

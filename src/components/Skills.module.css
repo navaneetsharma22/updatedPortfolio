@@ -1,0 +1,124 @@
+.skills {
+  padding: 80px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.skillsHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.skillsHeader .sectionSubtitle {
+  margin: 0 auto;
+}
+
+.marqueeWrap {
+  position: relative;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.marqueeWrap::before,
+.marqueeWrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.marqueeWrap::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-primary), transparent);
+}
+
+.marqueeWrap::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-primary), transparent);
+}
+
+.marqueeTrack {
+  display: flex;
+  gap: 40px;
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
+
+.marqueeTrack:hover {
+  animation-play-state: paused;
+}
+
+.skillItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--bg-card);
+  padding: 16px 28px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  transition: all var(--transition-base);
+  cursor: default;
+}
+
+.skillItem:hover {
+  border-color: var(--accent-purple);
+  background: var(--bg-card-hover);
+  transform: translateY(-3px);
+}
+
+.skillIcon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  filter: grayscale(0.3);
+  transition: filter var(--transition-base);
+}
+
+.skillItem:hover .skillIcon {
+  filter: grayscale(0);
+}
+
+.skillName {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-gray);
+  white-space: nowrap;
+}
+
+/* Second row reverse */
+.marqueeTrackReverse {
+  animation-direction: reverse;
+}
+
+@media (max-width: 809px) {
+  .skills {
+    padding: 60px 0;
+  }
+
+  .skillItem {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .skillIcon {
+    width: 22px;
+    height: 22px;
+    font-size: 18px;
+  }
+
+  .skillName {
+    font-size: 13px;
+  }
+
+  .marqueeTrack {
+    gap: 24px;
+  }
+}

@@ -1,0 +1,133 @@
+.navbar {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: rgba(30, 31, 33, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-light);
+  z-index: 1000;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.navLogo {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-white);
+  display: none; /* Hide logo in pill on desktop usually, but let's keep it visible if they want */
+}
+
+.navPill {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  transition: all var(--transition-base);
+}
+
+.navIcon:hover, .navIcon.active {
+  background: var(--accent-purple);
+  color: var(--text-white);
+  box-shadow: 0 4px 15px var(--accent-purple-glow);
+}
+
+.navIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.hamburger span {
+  width: 24px;
+  height: 2px;
+  background: var(--text-white);
+  transition: all 0.3s;
+}
+
+.mobileMenu {
+  display: none;
+}
+
+@media (max-width: 809px) {
+  .navbar {
+    bottom: auto;
+    top: 20px;
+    width: calc(100% - 40px);
+    justify-content: space-between;
+  }
+  .navLogo {
+    display: block;
+  }
+  .navPill {
+    display: none;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .hamburger.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .hamburger.open span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .mobileMenu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: var(--bg-primary);
+    z-index: 1050;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+  
+  .mobileMenu.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+  .mobileNavLink {
+    font-size: 24px;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--text-white);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}

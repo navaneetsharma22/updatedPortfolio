@@ -1,0 +1,242 @@
+.resume {
+  padding: var(--section-padding);
+}
+
+.resumeContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.columnHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.iconBox {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-purple);
+}
+
+.iconBox svg {
+  width: 24px;
+  height: 24px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-left: 24px;
+  border-left: 1px solid var(--border-light);
+}
+
+.timelineItem {
+  position: relative;
+  background: linear-gradient(145deg, rgba(39, 40, 41, 0.4), rgba(30, 31, 33, 0.5));
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: all var(--transition-base);
+}
+
+.timelineItem:hover {
+  background: linear-gradient(145deg, rgba(39, 40, 41, 0.8), rgba(30, 31, 33, 0.9));
+  border-color: var(--accent-purple);
+  transform: translateY(-5px);
+}
+
+.timelineDot {
+  position: absolute;
+  left: -30px;
+  top: 36px;
+  width: 12px;
+  height: 12px;
+  background: var(--accent-purple);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--accent-purple-glow);
+}
+
+.timelineDate {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-purple);
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.timelineRole {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-white);
+  margin-bottom: 6px;
+}
+
+.timelineCompany {
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--text-gray);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.timelineDesc {
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* Experience Card Styles */
+.expCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+.expCard:hover {
+  border-color: var(--border-light);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.expHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.expCompanyGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.expCompany {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-white);
+}
+
+.expBadge {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-light);
+  color: var(--text-gray);
+  background: transparent;
+}
+
+.expDate {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.expRole {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  letter-spacing: 1.5px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.expSkillsSection {
+  margin-bottom: 24px;
+}
+
+.expSkillsLabel {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.expSkillsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.expSkillIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-gray);
+  text-transform: uppercase;
+}
+
+.expDesc {
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--text-gray);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.expBullets {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.expBulletItem {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  padding-left: 16px;
+  border-left: 2px solid var(--border-light);
+}
+
+@media (max-width: 1079px) {
+  .resumeContainer {
+    gap: 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  .timelineItem, .expCard {
+    padding: 24px;
+  }
+  
+  .timelineDot {
+    left: -28px;
+    top: 28px;
+  }
+}
